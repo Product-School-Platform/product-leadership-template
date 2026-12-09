@@ -25,7 +25,7 @@ ___
 
 ## How to submit
 
-- In Module 6, generate your presentation in the **[Final Project Deliverables Builder](https://product-school-platform.github.io/ps-content-library/certifications/plc/2026.1/Modules/Final%20Project%20Deliverables%20Builder.html)**. It pulls your deliverables from this repo, or from your uploaded files if the repo is private. Then you add your reflection and download `final-presentation.html`. Commit it to the root of this repo, so the repo holds your full final project.
+- In Module 6, generate your presentation in the **Final Project Deliverables Builder**. It pulls your deliverables from this repo, or from your uploaded files if the repo is private. Then you add your reflection and download `final-presentation.html`. Commit it to the root of this repo, so the repo holds your full final project.
 - Submit **both** your **repo URL** and your **presentation** on the Learning Platform within **7 days** of your cohort ending. Upload the HTML file, or share its link if you've turned on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Repo structure
